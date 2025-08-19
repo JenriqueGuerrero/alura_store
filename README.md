@@ -49,7 +49,7 @@ Tras el análisis exhaustivo, se identificaron patrones importantes:
 
 ## 📌 Recomendación Final
 
-**Tienda recomendada para vender: Tienda 4**
+**Tienda recomendada para vender: Tienda 2**
 
 **Justificación basada en datos**:
 - ✅ Menores ingresos totales (25% menos que el promedio)
