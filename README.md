@@ -42,7 +42,7 @@ El análisis incluyó múltiples visualizaciones para comunicar efectivamente lo
 
 Tras el análisis exhaustivo, se identificaron patrones importantes:
 
-- La **Tienda 4** mostró un desempeño consistentemente inferior
+- La **Tienda 2** mostró un desempeño consistentemente inferior
 - Mayor variabilidad en calificaciones entre tiendas
 - Diferencias significativas en costos de envío
 - Concentración de ventas en categorías específicas por tienda
